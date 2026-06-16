@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Tenant</title>
+  <link rel="stylesheet" href="/stylesheets/editTenant.css">
+</head>
+<body>
+  <h2>✏️ Edit Tenant</h2>
+  <form action="/tenants/update/<%= tenant._id %>" method="POST">
+    <input type="text" name="name" placeholder="name" value="<%= tenant.name %>" required /><br/>
+    <input type="text" name="phone" placeholder="phone" value="<%= tenant.phone %>" required /><br/>
+    <input type="text" name="roomNumber"placeholder="room number" value="<%= tenant.roomNumber %>" required /><br/>
+    <input type="number" name="rentAmount"placeholder="rental amount" value="<%= tenant.rentAmount %>" required /><br/>
+    <input type="number" name="dueAmount" placeholder="due amount" value="<%= tenant.dueAmount %>" required /><br/>
+  <input type="number" name="total" placeholder="total" required /><br/>
+
+    <button type="submit">Update</button>
+  </form>
+  <br>
+  <a href="/tenants">⬅️ Back to List</a>
+</body>
+</html>

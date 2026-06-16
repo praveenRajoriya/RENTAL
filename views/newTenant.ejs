@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Tenant</title>
+  <link rel="stylesheet" href="/stylesheets/addTenant.css">
+</head>
+<body>
+  <h2>➕ Add New Tenant</h2>
+  <form action="/tenants" method="POST">
+    <input type="text" name="name" placeholder="Name" required /><br/>
+    <input type="text" name="phone" placeholder="Phone" required /><br/>
+    <input type="text" name="roomNumber" placeholder="Room No." required /><br/>
+    <input type="number" name="rentAmount" placeholder="Rent" required /><br/>
+    <input type="number" name="dueAmount" placeholder="Due Amount"  required /><br/>
+       <input type="number" name="total" placeholder="total"  required /><br/>
+
+    <button type="submit">Add Tenant</button>
+  </form>
+  <br>
+  <a href="/tenants">⬅️ Back to List</a>
+</body>
+</html>

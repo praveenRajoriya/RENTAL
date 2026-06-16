@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Tenants</title>
+  <link rel="stylesheet" href="/stylesheets/tenant.css" />
+</head>
+<body>
+  <h1>🏠 Tenant List</h1>
+  <a href="/tenants/new">➕ Add New Tenant</a>
+  <button><a href="/login">log out</a></button>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Name</th><th>Phone</th><th>Room</th><th>Rent</th><th>Due</th><th>total</th><th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% tenants.forEach(tenant => { %>
+        <tr>
+          <td><%= tenant.name %></td>
+          <td><%= tenant.phone %></td>
+          <td><%= tenant.roomNumber %></td>
+          <td>₹<%= tenant.rentAmount %></td>
+          <td>₹<%= tenant.dueAmount %></td>
+          <td><%=tenant.total %></td>
+         
+
+          <td>
+            <a href="/tenants/edit/<%= tenant._id %>">✏️ Edit</a>
+           
+            <form action="/tenants/delete/<%= tenant._id %>" method="POST" style="display:inline;">
+              <button type="submit" onclick="return confirm('Delete this tenant?')">🗑️ Delete</button>
+            </form>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</body>
+</html>

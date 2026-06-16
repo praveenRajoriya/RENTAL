@@ -1,0 +1,149 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #009688, #ff7043);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container Animation */
+.container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  animation: fadeInUp 0.7s ease forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.content {
+  text-align: center;
+}
+
+/* Rotating Logo */
+.img1 {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  animation: rotateLogo 8s linear infinite;
+}
+
+@keyframes rotateLogo {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.header {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Input Fields */
+.detail {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.detail:focus {
+  border-color: #009688;
+  box-shadow: 0 0 5px rgba(0,150,136,0.5);
+  outline: none;
+}
+
+/* Main Button */
+.btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0.5rem 0;
+  transition: background 0.3s, transform 0.2s;
+}
+
+/* Register Button */
+.int {
+  background: #ff7043;
+}
+.int:hover {
+  background: #e64a19;
+  transform: translateY(-2px);
+}
+
+/* Social Buttons */
+.fbk {
+  background: #3b5998;
+}
+.fbk:hover {
+  background: #2d4373;
+  transform: translateY(-2px);
+}
+
+.ggl {
+  background: #db4437;
+}
+.ggl:hover {
+  background: #b23121;
+  transform: translateY(-2px);
+}
+
+.btn i {
+  margin-right: 8px;
+}
+
+/* OR Separator */
+.or {
+  margin: 1rem 0;
+  color: #777;
+  font-weight: 500;
+}
+
+/* Footer */
+footer {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+footer hr {
+  margin: 1rem 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+a {
+  text-decoration: none;
+  color: #009688;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #00695c;
+}
